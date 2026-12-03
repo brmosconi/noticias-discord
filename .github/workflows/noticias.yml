@@ -1,0 +1,44 @@
+name: Notícias para o Discord
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-discord
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Buscar feeds e postar
+        env:
+          WEBHOOK_GAMES: ${{ secrets.WEBHOOK_GAMES }}
+          WEBHOOK_ENTRETENIMENTO: ${{ secrets.WEBHOOK_ENTRETENIMENTO }}
+          WEBHOOK_MARINGA: ${{ secrets.WEBHOOK_MARINGA }}
+          WEBHOOK_NOTICIAS: ${{ secrets.WEBHOOK_NOTICIAS }}
+        run: python rss_discord.py
+
+      - name: Salvar notícias já postadas
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || (git commit -m "Atualiza notícias já postadas" && git push)
