@@ -1,0 +1,41 @@
+# ============================================================
+#  Configuração do robô de notícias para o Discord
+# ============================================================
+
+# Arquivo OPML com os feeds (exportado do Feeder)
+opml = "feeds.opml"
+
+# Nome que aparece como autor das mensagens no Discord
+nome_do_bot = "Notícias"
+
+# Notícias mais antigas que isso (em horas) são ignoradas
+max_idade_horas = 24
+
+# Máximo de notícias postadas por categoria a cada rodada (evita enxurrada no canal)
+max_por_execucao = 25
+
+# Na primeira vez que um feed é lido, só marca tudo como "já visto" sem postar.
+# Assim o canal não recebe dezenas de notícias antigas de uma vez.
+silenciar_primeira_leitura = true
+
+# Palavras que bloqueiam a notícia quando aparecem no título (maiúsculas não importam).
+# Os bloqueios que você já tem no Feeder (ex.: "ranked") são lidos do OPML automaticamente.
+bloquear = [
+  # "rumor",
+  # "deals",
+]
+
+# Feeds do OPML que NÃO devem ir para o Discord (pelo nome ou pela URL)
+ignorar_feeds = [
+  # "GamingLeaksAndRumours",
+]
+
+# Qual pasta do OPML vai para qual canal.
+# À esquerda, o nome da pasta como está no Feeder; à direita, o nome do "secret"
+# do GitHub onde está a URL do webhook daquele canal.
+# Para ativar outra pasta, tire o # da linha e crie o secret correspondente.
+[categorias]
+"Games" = "WEBHOOK_GAMES"
+# "Entretenimento" = "WEBHOOK_ENTRETENIMENTO"
+# "Maringá" = "WEBHOOK_MARINGA"
+# "Notícias" = "WEBHOOK_NOTICIAS"
