@@ -86,7 +86,6 @@
   "447e262ab7d25441"
  ],
  "https://gamesbeat.com/feed/": [
-  "730ecdc0c68a8a81",
   "59d97c5c27e4f837",
   "47e36af675cd3f3c",
   "a44298037962a5f9",
@@ -95,7 +94,9 @@
   "c14d7bf66d06fff8",
   "aa0ab4affefdf378",
   "75574b693f33892b",
-  "32d6459bdd583516"
+  "32d6459bdd583516",
+  "d320974a33eca9d1",
+  "730ecdc0c68a8a81"
  ],
  "https://indiegamesplus.com/feed/": [
   "6f2dc95227074030",
@@ -448,8 +449,8 @@
   "fad7a917c45792a8",
   "0f6b55ed88ec654e",
   "b31d26b1b416d4c1",
-  "1449faa6bb355961",
   "0bfcd4a8ae11e9d9",
+  "1449faa6bb355961",
   "ee1930895fb93cc1",
   "4b646e98fba070e8",
   "ac47b996f796bbab",
