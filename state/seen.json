@@ -22,6 +22,7 @@
   "ec2684f4715d6976"
  ],
  "https://gameinformer.com/rss.xml": [
+  "634378e2ffed02df",
   "ae6a7119a708b6b6",
   "03486bed1da6d61b",
   "8c8684218220deca",
@@ -75,6 +76,16 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "f5b999b319deac95",
+  "666164fb83a0fbaa",
+  "daa2ebaaae774df1",
+  "5a29e9ca6e405f39",
+  "124e8658a5b452ea",
+  "7f0879900024f485",
+  "daa08783bfc4bff6",
+  "1898d8fe8639677a",
+  "82b7573bf3407886",
+  "8beb405d823871da",
   "7cb6f1dce96d2fd3",
   "0708a047ec41c567",
   "64150ab7256e09b7",
@@ -91,6 +102,9 @@
   "447e262ab7d25441"
  ],
  "https://gamesbeat.com/feed/": [
+  "1c4188574436c19b",
+  "c8adc8324cdc5ace",
+  "730ecdc0c68a8a81",
   "59d97c5c27e4f837",
   "47e36af675cd3f3c",
   "a44298037962a5f9",
@@ -100,8 +114,7 @@
   "aa0ab4affefdf378",
   "75574b693f33892b",
   "32d6459bdd583516",
-  "d320974a33eca9d1",
-  "730ecdc0c68a8a81"
+  "d320974a33eca9d1"
  ],
  "https://indiegamesplus.com/feed/": [
   "6f2dc95227074030",
@@ -116,6 +129,9 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "98a11481aabd9d8f",
+  "aada5681b3e3ce61",
+  "dc64958f9ef64620",
   "c87b8cf01e73e76f",
   "cabd7243e7c7a6ec",
   "991b78920037ee82",
@@ -177,6 +193,9 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "ffaeae7987895750",
+  "4ed98cce3246327a",
+  "b1b7ae2944cde95d",
   "228741821621020c",
   "cc48c7fb356d71cb",
   "572167db9a91c9fa",
@@ -447,6 +466,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "ddbc6f09b041dd78",
   "589369bbde784060",
   "c6729f40a9154ad3",
   "67447855a42bf540",
@@ -499,11 +519,22 @@
   "d79508e1bfa36851"
  ],
  "https://www.gematsu.com/feed": [
+  "3cd00839bab0f537",
+  "570bd086b72134c4",
+  "0db4778c455e7a54",
+  "982138c5f601e01c",
+  "3d4e3300f9df4cda",
+  "58bcb12c56df1d71",
+  "11c9a0e75e2a7f19",
+  "eceafea2ee78641c",
+  "891a2586c5f1f434",
+  "2ef271cc36e8d4df",
+  "016d6f741c676de4",
   "bdeae84f97e4aecb",
   "fc1ed5988c28dc71",
+  "94ea02127444cd83",
   "93ab4842523df458",
   "d22620083a475601",
-  "2ef271cc36e8d4df",
   "1df182980b547a96",
   "9a467c544ca68ba5",
   "77e2b1635e6af27b",
@@ -526,6 +557,11 @@
   "e6669c8b4f177a83"
  ],
  "https://www.ign.com/rss/articles/feed": [
+  "424e9bf2464d01be",
+  "531cffe794bed3ff",
+  "f30727906a6f278d",
+  "2768fed00d7d2d9b",
+  "bc79168d00ecc773",
   "30367245e10a2421",
   "b306364a1cfa1137",
   "9f17c44024a29e59",
@@ -553,6 +589,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "235c9946a337faf7",
   "a7b43204aaeae9b1",
   "80dd69982f868c1a",
   "2d72d82cc1d92c4b",
@@ -580,6 +617,48 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "546095c8c0fffdfa",
+  "81219f1dff9a4f4b",
+  "73d847473e75f83c",
+  "aed120d9e27a0273",
+  "15996ece6ac9454c",
+  "6a225373e4ec4b88",
+  "8d0b8a47076e95eb",
+  "d1f9f10750fe1e6e",
+  "e5bea8cdddba6f2f",
+  "d364cda27dc335db",
+  "e3daca860520aaa9",
+  "b9493096992d5b91",
+  "da2757d14e18f8fa",
+  "de60e79034f6728e",
+  "a8d1075062115a8d",
+  "647ec7a681b420c8",
+  "d0b4a3f9bcd1e6d0",
+  "66496e5000b12bcd",
+  "cc577c09e41bb678",
+  "796c6e6c23a7dc82",
+  "9e5d2a52d6312988",
+  "a329ffaecbdedaef",
+  "00a88ea22b05d70c",
+  "ce4fc33342e1db16",
+  "06ab05f23849e189",
+  "a7789b2ba8f4f487",
+  "9e8d288b5d1ef799",
+  "a580bc2f2f3c162a",
+  "79e41279b8476b69",
+  "1a9b8258c38cb957",
+  "6fb09d5367bf2df8",
+  "f6d12a305bfa6e14",
+  "6e15b31f7a4a9093",
+  "a7522bfe67965592",
+  "4f462221b91280cb",
+  "9397294469ad8a57",
+  "736f521f9c450be8",
+  "df228c6c2037848f",
+  "06d98a67be48b578",
+  "163d90ccd728ee49",
+  "1b92418119a6b166",
+  "a24d18a61bdcfafc",
   "1a5ccac401830b2f",
   "02efadd68eeec5e0",
   "bba7cf4304a0778c",
@@ -648,6 +727,11 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "e52dec2953259497",
+  "700f7703df403e48",
+  "8e7700710c087e68",
+  "5866d12ba47e7512",
+  "db4ee7ef578a964e",
   "728909a01bc3c42e",
   "6930ea00d41bb71c",
   "44b16bb075ef06aa",
@@ -718,6 +802,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "61438483f22d6803",
   "ad01e9b5c6a2579f",
   "583a30f6f617e7c0",
   "da19c0d2d106f8b1",
