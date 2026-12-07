@@ -92,6 +92,16 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "1770037db07b25cf",
+  "d1a2086812658922",
+  "84e6cc2beaeef3b2",
+  "75e3d832ef9c516e",
+  "0342179fd1b90b86",
+  "f61e7bd3d8684293",
+  "58adcfaedf46b946",
+  "1f2bad20d1dfcd65",
+  "eac33cf40105a1dd",
+  "3d3407b4fd1d89a4",
   "4a408212827e081b",
   "5c1794ff689616ae",
   "2e51e41d5114137d",
@@ -421,16 +431,17 @@
   "447e262ab7d25441"
  ],
  "https://gamesbeat.com/feed/": [
+  "f465d53148c6f960",
   "71b2072b14e14aeb",
   "e0841ad4ba2ad715",
   "3c1699fd1c9fe9e6",
   "b43ab1f8e58bbaee",
-  "6939c654526a9155",
   "d8b9f0a8ba80b6a6",
   "af9787322f1fc486",
   "1346f40c494c7cbe",
   "b5b2b69b95419de2",
   "7a3293542cf99081",
+  "6939c654526a9155",
   "4c7037148b2e3a91",
   "6737f124bd747d24",
   "467eab45ab618d21",
@@ -466,6 +477,9 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "58b0e9131d8c251a",
+  "355a18dbb3c1d1a4",
+  "27517afcfa27f872",
   "87f0d6d7724caea8",
   "b5e963aef53447f5",
   "85367b4b56018e5c",
@@ -531,6 +545,7 @@
   "1ba7184acff4e038"
  ],
  "https://mynintendonews.com/feed/": [
+  "dc3011d2639f613b",
   "44fa5d319f25238c",
   "c9f9d76a98c0b2d3",
   "0f20908a3f4cd263",
@@ -588,6 +603,10 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "84b3d3cbc16b96a3",
+  "15c094bbd9b6500e",
+  "eafabc8cac9529a6",
+  "5627b1b6926ffb74",
   "5a7f347bb2a2bf05",
   "ef3d223d3e29efda",
   "ee4cc1258d488627",
@@ -725,6 +744,8 @@
   "e6002a845779fac3"
  ],
  "https://www.eurogamer.net/feed": [
+  "90abe109c55f591e",
+  "9abe07416f29517d",
   "814d45d943e01873",
   "b9f9df2d0a2defdc",
   "f7e9c24174d7ad48",
@@ -965,6 +986,8 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "45c0fab4607e34f5",
+  "389443e23f54674e",
   "7c79c88cdf50e03e",
   "1a7308e24ce429a1",
   "4704228388b30b63",
@@ -1048,11 +1071,15 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "d9b6392868cef97f",
+  "e310ee03a09f2ff7",
+  "384c25c0b78abb91",
+  "336a0a50a1695512",
   "600cb80b1cbb592c",
+  "6eb826c833198d59",
+  "e13e15349b7245bf",
   "067c52146053aff2",
   "fda58e187703ed9a",
-  "e13e15349b7245bf",
-  "6eb826c833198d59",
   "b7193406a6a7bd25",
   "05b443d122e199e9",
   "ba18a77b58a25fdc",
@@ -1089,8 +1116,8 @@
   "b0724afbd26dcebb",
   "24725d941d8ce84f",
   "e2ccc884a92e2122",
-  "8bad5a2f7e93b99a",
   "e6f7988bad1398dc",
+  "8bad5a2f7e93b99a",
   "5baf5948903a1be9",
   "dd0e4bceacfdbd82",
   "ecc4881b6de825cb",
@@ -1276,6 +1303,10 @@
   "e6669c8b4f177a83"
  ],
  "https://www.ign.com/rss/articles/feed": [
+  "e6f58fc3ed37b624",
+  "618dce22c25a0ccd",
+  "c01d7be4a6a5d779",
+  "342db1e33392527f",
   "ff6e9605564ff347",
   "b851e6ba0919c51e",
   "79fc335cd82221a8",
@@ -1386,6 +1417,9 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "c7f90ffad5f720af",
+  "efe5e0bc330be60b",
+  "83e47b8f2c914c7a",
   "deeb2b6fa6fc6ba6",
   "8d86de1535a6b428",
   "88e61dec549db1f6",
@@ -1422,7 +1456,6 @@
   "0f3e0ced3b3d9a90",
   "1df9f79e292c1d83",
   "f7232d458b2f2a8f",
-  "c7f90ffad5f720af",
   "9855c566c16a63f9",
   "f33b22491c792751",
   "dca72b0a4e8b5569",
@@ -1454,6 +1487,8 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "ed25ebef215b1e5a",
+  "0d31a3a91940702e",
   "49805fed74980dc1",
   "133af01e8b48fa30",
   "959ce670aa253e11",
@@ -1630,6 +1665,11 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "86d3002749004e5d",
+  "d0f3472dd6d847ed",
+  "69974830916cc8db",
+  "87702a8c5f973b53",
+  "ef20c41fb93ec609",
   "23a7f1b52f357661",
   "4a676e8ba7b41135",
   "42fa750e8a3dfb62",
@@ -1680,7 +1720,6 @@
   "418e740d16db47c7",
   "4f0192ce4b8ddc27",
   "dc9a264fc8b742d2",
-  "69974830916cc8db",
   "bf333c8767007958",
   "cd75aead0662b4b7",
   "63d1aa55c6b5ea4d",
@@ -1788,6 +1827,7 @@
   "7bf35b7e894d965b"
  ],
  "https://www.purexbox.com/feeds/latest": [
+  "ca66d8d098802167",
   "57d280fb5ff2dee9",
   "c465da13b59294d2",
   "ef8655c47809fa31",
@@ -1838,6 +1878,8 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "0e0c78155b52054c",
+  "86d46b7b5d49ed31",
   "b86fdd8b99c932f6",
   "efd2a6d2a13027fd",
   "bbf4611d60443cb0",
