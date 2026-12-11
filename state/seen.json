@@ -144,6 +144,7 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "ca68a0611ee53554",
   "12c6555d8b65b12e",
   "25dca427f01d224b",
   "5be3c056acbdb66f",
@@ -642,8 +643,7 @@
   "fd2f6a499cc69887",
   "816f9651e6666e12",
   "52429d6c5e596420",
-  "7860e90208a70147",
-  "732c87e686e9afeb"
+  "7860e90208a70147"
  ],
  "https://gamesbeat.com/feed/": [
   "4828f6d3a09d9852",
@@ -1234,6 +1234,10 @@
   "e6002a845779fac3"
  ],
  "https://www.eurogamer.net/feed": [
+  "36fae2abb8e568f7",
+  "5a13de85564df243",
+  "2d63e9879852d258",
+  "0145fdec8a53aa07",
   "5bf551b7288d9d4b",
   "010c338d20a47bdb",
   "ff6184016f72977a",
@@ -1405,6 +1409,7 @@
   "48e9f2543a55a3f4"
  ],
  "https://www.gamesindustry.biz/feed": [
+  "6fdbabaefb629d8d",
   "d3151bd01279503b",
   "1b7934f168d51545",
   "18b75fef27fe51bd",
@@ -1537,6 +1542,7 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "09de19bcee733f4d",
   "9ccceed5e16e7ccb",
   "b16e0ccea2279a7b",
   "e848f57ff7a056ca",
@@ -1728,6 +1734,9 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "531776b1fc3daacc",
+  "e37ae545ce843bd4",
+  "ce17d624d2a854d5",
   "e02fbea3e9f000e2",
   "a34d1009edc7d127",
   "984a3d387adf81d9",
@@ -1769,8 +1778,8 @@
   "9dd6015124dc6c9c",
   "df831d2a69836f14",
   "4ce4692b6413f806",
-  "ebaff296852146de",
   "1db8371c6d9a0a13",
+  "ebaff296852146de",
   "c4d2f94c5c32578e",
   "bd7520e1d7c5552a",
   "d30b639fd1fca77b",
@@ -2394,6 +2403,9 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "6bb2986f3019f11d",
+  "c6ac1b7c5c39092a",
+  "f360ef43ecbb3c9e",
   "25d6f85008417f46",
   "7c6d8c074ea6d39b",
   "f9ef0fdc2b30749d",
@@ -2784,6 +2796,10 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "62911ff6677c255d",
+  "c4f3b97d990a9bf7",
+  "2406eabdb16f9d0a",
+  "d8f3170fcb0b5889",
   "f342ad5c290ea93f",
   "ee00a44b2f63e25b",
   "44d63018acad5477",
@@ -3105,6 +3121,7 @@
   "7bf35b7e894d965b"
  ],
  "https://www.purexbox.com/feeds/latest": [
+  "0b9366429c901a17",
   "9ea3a005b34eb951",
   "a6b11da8f3dd2cba",
   "43b0ed9c0c788189",
@@ -3337,6 +3354,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "fc9da8ebd152ba15",
   "fbed90c80444b758",
   "9f75b4a077195c39",
   "82cb24d3f055ccc8",
