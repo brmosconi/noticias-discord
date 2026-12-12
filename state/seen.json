@@ -148,6 +148,13 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "717f7e0f0fd78a68",
+  "9a0e70b32b1b1e44",
+  "c56ee68cd3f5d00c",
+  "9ada35488a649db2",
+  "9f3a6495436df75e",
+  "0607b71c53e96aa2",
+  "52303211f7ecce82",
   "f7d2418dc6c33406",
   "d34ac02dc3fca88e",
   "73a31107dee2b943",
@@ -640,14 +647,7 @@
   "89f7c905bfaca327",
   "a2eb05aeb02db7d6",
   "a9c01072ec7c0d19",
-  "f6042df4f84c3c95",
-  "d92cd5e6508dcf9e",
-  "ab2dee67b420dbcc",
-  "8f092c625421f04e",
-  "b44ca10c015acc9d",
-  "6b584a9eeb994530",
-  "e41f4c49a02d854b",
-  "cc54756ff1be2fa2"
+  "f6042df4f84c3c95"
  ],
  "https://gamesbeat.com/feed/": [
   "80698a2171aea042",
@@ -758,6 +758,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "41cf836a40a00195",
   "8a46c02c8b254a84",
   "81bbe78c55248633",
   "036a73c91c1d1fa6",
@@ -1048,6 +1049,8 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "18e6a82af8e9fb54",
+  "dcf5ffa3793629f6",
   "25ce5600de161cd9",
   "2b9a6ba7d2e62da0",
   "95b1eb4b7ef32636",
@@ -1862,8 +1865,8 @@
  ],
  "https://www.gamesradar.com/feeds.xml": [
   "c3f0f13a5c0d6dff",
-  "0691cde831517df1",
   "d17ab748d11b04ed",
+  "0691cde831517df1",
   "7ce4282fc76ab2c3",
   "05afe9c7232a7edf",
   "984acbc0a87b9df4",
@@ -1882,10 +1885,10 @@
   "38e2f0e43f1b8ea2",
   "24c020e7e742856e",
   "26f64b8bc9bc821f",
-  "726dfc25b610e51c",
   "5a8cf2474cbebab6",
   "92d050495d6eb506",
   "dcb9c090c4153b1e",
+  "726dfc25b610e51c",
   "95ebe09a7e0912a9",
   "d2ea871a4adc781f",
   "53c5a9a367701811",
@@ -2744,6 +2747,8 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "584498d143b294dc",
+  "0029e4a146bd3a9e",
   "2bd7e9d50f330c29",
   "85918c6baa092493",
   "a29b5aa517c8fa35",
@@ -3039,6 +3044,8 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "a4323d3989672ec3",
+  "a187a75027b8695f",
   "67dbf43bffe135aa",
   "4ff27c4319ae1059",
   "dcbd1cbc460f3319",
@@ -3681,6 +3688,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "05c3823fc3a75c96",
   "585e7a43c43c9fb5",
   "7c8b7eb0b2236f32",
   "4cbaa855f54587e6",
