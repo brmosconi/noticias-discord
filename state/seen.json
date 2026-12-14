@@ -150,6 +150,10 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "0ef43bed99d9c2b1",
+  "c27c38bb378aea7f",
+  "3b2b0603c0a75d5b",
+  "c2a6035e6ca87cb0",
   "abfcda009e146e94",
   "0e6717e24c7cda60",
   "c489c1ff14840118",
@@ -645,13 +649,10 @@
   "1f2bad20d1dfcd65",
   "eac33cf40105a1dd",
   "3d3407b4fd1d89a4",
-  "4a408212827e081b",
-  "5c1794ff689616ae",
-  "2e51e41d5114137d",
-  "429047b1b11ae087",
-  "bacdd07e8f3a507a"
+  "4a408212827e081b"
  ],
  "https://gamesbeat.com/feed/": [
+  "9ad1706cfdecae1a",
   "31a408622876b1b5",
   "f9cc6a1e4c1c5b4f",
   "a2ba21bc3d2507d0",
@@ -765,6 +766,10 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "5639b7c34be8fe61",
+  "fdb167a4728e8281",
+  "f17c2ac131b69726",
+  "5295a8066c0fb9e7",
   "cd565ef2f78ef252",
   "b3be53267545cb23",
   "28ea48fb9cac0e48",
@@ -1089,6 +1094,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "0a7d22230418d955",
   "6dd488b85dcd9c9d",
   "c3fa436b62c70d97",
   "c4e5735129d1f515",
@@ -1732,6 +1738,8 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "bdf3bfbc1c24a1eb",
+  "6f299e9c62239cd6",
   "c4ae05148197efba",
   "41fb40c4f0e7a59d",
   "8eef5f325b1a6cc0",
@@ -2000,6 +2008,9 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "0529e0c6cf164b68",
+  "5fbccd611af5a64b",
+  "c3d6547f73e92a90",
   "03d47b14baef7e29",
   "2df2477096584568",
   "4f38c095d51612db",
@@ -3291,6 +3302,10 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "89606e00bf447be6",
+  "0e8763ba78a4e8db",
+  "9402433413a8f2a9",
+  "475fc6cfaddbe2b5",
   "b793dd2a3f7fc053",
   "6c2fe4550cc621cf",
   "af8a9d5d9e902b58",
@@ -3848,6 +3863,8 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "bc6c14c9d9d728ba",
+  "0fb99ad41935dca3",
   "5777aaab1235e9b8",
   "aeaa8d7702826cd6",
   "ae8945d23028fe1a",
@@ -3865,7 +3882,6 @@
   "5735836dcf42323f",
   "c68a89e770851cf9",
   "dcda349033638ac9",
-  "0fb99ad41935dca3",
   "25279537a0434b10",
   "17c6fd70fa7d950c",
   "a14f53c798f44623",
