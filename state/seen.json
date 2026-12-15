@@ -150,6 +150,9 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "8df049c183d129fa",
+  "737c871060f21e19",
+  "1f80e7a909d1b2d4",
   "89f04d1fb8d6027e",
   "ad0e88037600f223",
   "acd466de04045439",
@@ -646,10 +649,7 @@
   "f4e5a4cd0dda6afe",
   "8bc6f784545183a7",
   "eddc738ae8ddcfac",
-  "b52f741633c6f957",
-  "17514a82f840a7a0",
-  "72ac66bf37d7a6ea",
-  "bae0fe2b3f72421a"
+  "b52f741633c6f957"
  ],
  "https://gamesbeat.com/feed/": [
   "afe8c743d5bf97dc",
@@ -1403,6 +1403,7 @@
   "e6002a845779fac3"
  ],
  "https://www.eurogamer.net/feed": [
+  "985d18d4bedbaaa3",
   "9476f751f4832af3",
   "9a76a711b5d0788f",
   "fa94a7051dee1922",
@@ -2018,6 +2019,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "20158cb5ad4f2e12",
   "4c925853a3d182bc",
   "0529e0c6cf164b68",
   "5fbccd611af5a64b",
@@ -2830,6 +2832,8 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "d486917d885b8878",
+  "18218033f0d05ff3",
   "24efdf8dfdab23a1",
   "82dcb584b093925f",
   "6e5951dcdac610b6",
@@ -3000,8 +3004,8 @@
   "8c40d8aaed116956",
   "3116e8ddaf2f23ac",
   "54bc793e63f1208c",
-  "8637aa3d7200e0d1",
   "6b675f1156d44826",
+  "8637aa3d7200e0d1",
   "d45a4163182f5545",
   "1f25d987534e71f4",
   "b5327fb7c7a7ca02",
@@ -3320,6 +3324,8 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "213d309703005fcc",
+  "544856f8a87215ae",
   "89606e00bf447be6",
   "0e8763ba78a4e8db",
   "9402433413a8f2a9",
@@ -3881,6 +3887,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "e0d24f88915bfb48",
   "9775edbf22513c8a",
   "f6b6023f9f0610f4",
   "77c919f3551c59f3",
@@ -4061,6 +4068,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "3150018bcebaec90",
   "40a33a04d82e7e75",
   "ef89e379be87b6b8",
   "517546c28167f487",
@@ -4383,6 +4391,7 @@
   "7616a37455cfcc64"
  ],
  "https://www.videogameschronicle.com/feed/": [
+  "8464096cd6a39f51",
   "f5bd8a0380ef1cbc",
   "ce06cc674f4b2699",
   "ccf53322405a8009",
