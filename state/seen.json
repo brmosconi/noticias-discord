@@ -28,6 +28,7 @@
   "ec2684f4715d6976"
  ],
  "https://gameinformer.com/rss.xml": [
+  "878cd4c1d45f7a50",
   "fdd99722c492b054",
   "67a0f1b7533ab463",
   "3012b93b91b15cf3",
@@ -164,6 +165,12 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "3690b3f2dd53ee2c",
+  "496dc940bae44e21",
+  "b7cb9ba869ea8d43",
+  "fcc36f151027fe8c",
+  "a3fdd962a7215adf",
+  "f293562792e39800",
   "f7700f0e7ba629e2",
   "022822a73b1f1ad0",
   "a7de1a8c096fed51",
@@ -657,13 +664,7 @@
   "7e81e3c06cd53713",
   "c105a88ba94bb76c",
   "16a867bbb466a3d1",
-  "74213d3771bab4e2",
-  "fd7a592d3066f536",
-  "b778f68dfde82458",
-  "4321668f6fd2a8ea",
-  "adda8bd8e0f535bb",
-  "a38bc4e1f56b6844",
-  "ca27972a7078cfc6"
+  "74213d3771bab4e2"
  ],
  "https://gamesbeat.com/feed/": [
   "5c6e7a17474a0d72",
@@ -828,6 +829,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "a5b8bd6c9a37f486",
   "f13435aec2db627f",
   "c62e2e38358b6a2e",
   "879d91794cbcbec8",
@@ -1262,6 +1264,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "06440884d5f36fe0",
   "6ca427fa5f5a8567",
   "fe23f787c789c9e0",
   "879f477b90f80ef5",
@@ -2398,6 +2401,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "1f2cb9493d0a3cd2",
   "97bd82d1ee2cd7eb",
   "1e91ac60602514e8",
   "266d55fe0b2fdb91",
@@ -2896,8 +2900,7 @@
   "62fba0039d859f39",
   "cfc2d5e1a54afafc",
   "177d705ce95c720f",
-  "2dda082ab21cb8b6",
-  "d46fe450a1b4aa04"
+  "2dda082ab21cb8b6"
  ],
  "https://www.gematsu.com/feed": [
   "dd286f82c63d7f83",
@@ -3532,6 +3535,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "9158e49033271cc1",
   "e0ef92f87d6d7bf2",
   "20da59640c97b9a9",
   "9857c78edc416544",
@@ -5160,7 +5164,6 @@
   "7616a37455cfcc64"
  ],
  "https://www.videogameschronicle.com/feed/": [
-  "998d87a36f7ab8cf",
   "e7e05a3902f2b331",
   "de6b19b9d7813990",
   "def0860b4a938ee0",
@@ -5171,6 +5174,7 @@
   "7ce929de10255349",
   "8d22611fc9258697",
   "a8e76d0004a71055",
+  "998d87a36f7ab8cf",
   "76fdc510528240b3",
   "6fcf897ec757d9a0",
   "878e5c39daf7256e",
