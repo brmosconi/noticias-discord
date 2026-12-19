@@ -166,6 +166,8 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "ab07fedbab564e23",
+  "698a7ef1d3de950f",
   "9a6f953b3e02dd90",
   "01512a1f02d980f5",
   "5048f5296a922e11",
@@ -663,9 +665,7 @@
   "eeda2780a9762225",
   "ed71cc9376c85236",
   "244c667bf093dd8f",
-  "529755136006189d",
-  "dc4a5106d55e00fd",
-  "8266e149eb12b5cc"
+  "529755136006189d"
  ],
  "https://gamesbeat.com/feed/": [
   "c9ecd16362f9fcd3",
@@ -1273,6 +1273,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "04076eee29a39083",
   "4ee4047996b49b41",
   "2315481a9235b8ee",
   "06440884d5f36fe0",
@@ -2073,6 +2074,7 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "ba029822b361976a",
   "174ddec87538ac28",
   "c4b9677065aecb19",
   "15524b7968fc3990",
@@ -2082,7 +2084,6 @@
   "fa413b39b479b119",
   "3e62911ce313a5ab",
   "7ae08e556eb838a1",
-  "ba029822b361976a",
   "0159539db5fff0ec",
   "c535eaefc3f3971d",
   "2d4f5a053475bdfc",
@@ -2422,11 +2423,11 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "f85c46cc41ecd420",
   "67a8d582a5c68c9c",
   "687065325a7dc020",
   "fbc4c57414afdc7e",
   "7741247b12de3307",
-  "27d20759aef965bd",
   "a2680e41a606e26b",
   "22d012c1d4b530cb",
   "19c23dd867601bee",
@@ -2472,6 +2473,7 @@
   "2762c98bcd4df771",
   "4e5889898f133a3e",
   "196d30bd43ca5ba4",
+  "27d20759aef965bd",
   "54ce258ad6780afe",
   "6418cf40a6bcbcdb",
   "b282fcef6a05407f",
@@ -2920,8 +2922,7 @@
   "600cb80b1cbb592c",
   "fda58e187703ed9a",
   "e13e15349b7245bf",
-  "067c52146053aff2",
-  "6eb826c833198d59"
+  "067c52146053aff2"
  ],
  "https://www.gematsu.com/feed": [
   "7ecd242a08852ce9",
@@ -3566,6 +3567,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "44084a2dc61538c8",
   "b906ff49053de586",
   "e59e83cbbb0ae019",
   "21289d5813719373",
@@ -4839,6 +4841,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "4f878bef0afa2996",
   "adb4cd9bf7e024d6",
   "3be9046d13c6f250",
   "f58dbc4611367e4d",
