@@ -166,6 +166,13 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "fdc18e55e5bc99dd",
+  "ba024c3e11cb1ca9",
+  "4d0e67e92a15a118",
+  "25d4488c9466379b",
+  "01fa29fe637a127e",
+  "4f6198aa0d74b5c9",
+  "01812ae38adf06e7",
   "8fa8cc197d7d06ec",
   "74ab5c947d653d40",
   "3c0d729aa230c48e",
@@ -658,14 +665,7 @@
   "14fca512c4e89ef2",
   "6e8a42bf342e7f98",
   "742aa1fe9377ed97",
-  "27aa4c6da79bed65",
-  "318489b53fbb8b86",
-  "625978adcdfc8e6e",
-  "68ef135fda5c326c",
-  "7a9e5cfb352c60b0",
-  "844aa41d3ee6b2b5",
-  "191a41e30555f44a",
-  "68b2d9612c678f15"
+  "27aa4c6da79bed65"
  ],
  "https://gamesbeat.com/feed/": [
   "3528638f87cee987",
@@ -835,6 +835,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "6c8ef3bd18a557ee",
   "cc0fd9fd169c6cc4",
   "d4bf4b01830f5118",
   "266b6b7da8e08ccd",
@@ -1688,6 +1689,7 @@
   "e6002a845779fac3"
  ],
  "https://www.eurogamer.net/feed": [
+  "e05b682211e76769",
   "994c83d0b62bca1f",
   "fbed2b0dd7c01140",
   "7689e6831e455879",
@@ -3601,6 +3603,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "e3ba7d6d16f83f80",
   "3beb0e90333671e8",
   "f261411ba8a7ab36",
   "2b354c49b5eb8c29",
@@ -3610,9 +3613,9 @@
   "36c179f6a9a1d6bf",
   "cb91366bd3c125ef",
   "a0bf2c830b9d3d49",
-  "fde57119ec024a4d",
-  "9e7b4dbbe9b75058",
   "b491cd219b54585c",
+  "9e7b4dbbe9b75058",
+  "fde57119ec024a4d",
   "44084a2dc61538c8",
   "b906ff49053de586",
   "e59e83cbbb0ae019",
@@ -4028,6 +4031,9 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "52eab6d487869139",
+  "62505d3e16d8fd7e",
+  "223d1eea1f24d3f3",
   "63ed1dbf5c410a9c",
   "a20b24cceacd5b2b",
   "61046935fe98046f",
@@ -4524,10 +4530,7 @@
   "590f875c6cb5442a",
   "fb520e2f9994c3b2",
   "445a1fb77d1915c6",
-  "d0f3472dd6d847ed",
-  "69974830916cc8db",
-  "87702a8c5f973b53",
-  "ef20c41fb93ec609"
+  "d0f3472dd6d847ed"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "53f7b358dcc13eef",
@@ -4668,6 +4671,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "848811fa68ba0f23",
   "369a7f9c0d33e00e",
   "e4bf1119a6ab875d",
   "ab11e77308c65d78",
