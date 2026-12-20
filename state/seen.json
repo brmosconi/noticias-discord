@@ -166,6 +166,10 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "ff19279b8957cb05",
+  "9efd4b6dadc42aa7",
+  "ac631460efa089ac",
+  "f16c63c3a72d51bf",
   "e63124f32d727dc8",
   "0d2f22b615628e0c",
   "ffdc01a0683ec552",
@@ -661,11 +665,7 @@
   "b4ea3a7571984e69",
   "ee17752f53ec40a4",
   "b12582c46ba017b2",
-  "d8081f9dd9621b62",
-  "e6842884509b27cd",
-  "d091d7f9bf35dd7a",
-  "83325ab5e61a442a",
-  "351f13b97a27ab84"
+  "d8081f9dd9621b62"
  ],
  "https://gamesbeat.com/feed/": [
   "e6b370df91ae63f1",
@@ -836,6 +836,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "71d5501325a7f73d",
   "5bc3f3c149d17560",
   "5c27c17ae3b28b85",
   "6c8ef3bd18a557ee",
@@ -2465,6 +2466,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "ef458ada9bf6b34b",
   "861a248abdfede93",
   "aba03caad1ded729",
   "c969ccef255622aa",
@@ -2497,8 +2499,8 @@
   "5acb7d700909a23b",
   "00a89219989b32b9",
   "7bfb321e46e18224",
-  "d33a73932bb5eea1",
   "c20c67f5f051b5b2",
+  "d33a73932bb5eea1",
   "c53331b014707214",
   "a75668632566a6a9",
   "fda00ea13bfe3786",
@@ -2963,8 +2965,7 @@
   "ead6fcddcecd9063",
   "ea378fdc0ab11edf",
   "1612b2dac5ccaf0b",
-  "2c13bd3a1503b658",
-  "12deed332dd9dcf4"
+  "2c13bd3a1503b658"
  ],
  "https://www.gematsu.com/feed": [
   "7ecd242a08852ce9",
@@ -3615,12 +3616,13 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "f4dd5dc881636f42",
   "ff107f0a45a8f75e",
   "a043ceb05760ace6",
-  "4970edc94f87dcdb",
-  "16456db35b4c7712",
-  "8af54e49fbe42802",
   "6657e4189cbd975a",
+  "16456db35b4c7712",
+  "4970edc94f87dcdb",
+  "8af54e49fbe42802",
   "4e4e7e34077a6c89",
   "e3ba7d6d16f83f80",
   "3beb0e90333671e8",
@@ -3632,9 +3634,9 @@
   "36c179f6a9a1d6bf",
   "cb91366bd3c125ef",
   "a0bf2c830b9d3d49",
+  "fde57119ec024a4d",
   "b491cd219b54585c",
   "9e7b4dbbe9b75058",
-  "fde57119ec024a4d",
   "44084a2dc61538c8",
   "b906ff49053de586",
   "e59e83cbbb0ae019",
@@ -4050,6 +4052,8 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "5842e584ce2050f5",
+  "d40e3946f5c7aca1",
   "4ee19e9d9d463c17",
   "e8557d9c15258b5a",
   "2ad9daf97faeeab2",
@@ -4547,9 +4551,7 @@
   "cbb2efb311851a9c",
   "aa3ae93be9dcfed2",
   "0e0013003e246b2a",
-  "8b36fe89cbfa7669",
-  "69b50e2b4ba72dda",
-  "3f05e7b5055423f9"
+  "8b36fe89cbfa7669"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "7afdc3434b043ada",
