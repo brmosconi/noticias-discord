@@ -28,12 +28,13 @@
   "ec2684f4715d6976"
  ],
  "https://gameinformer.com/rss.xml": [
+  "fd7aa096afe755fc",
+  "16fe790a7065e767",
   "3be6ee01c12b3252",
   "878cd4c1d45f7a50",
   "fdd99722c492b054",
   "67a0f1b7533ab463",
   "3012b93b91b15cf3",
-  "fd7aa096afe755fc",
   "fcf08b52ec048b1b",
   "df5d543d0b472149",
   "60e77f14ff7df74c",
@@ -166,6 +167,11 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "d909e4b23f6d8483",
+  "f0fc3591676d3eb3",
+  "3505213a32f6c644",
+  "0065db9ed1ec341e",
+  "cafc2b824eea305f",
   "e10fcd608298f61b",
   "12af9ee8b7d900c0",
   "e3dd8a99e8f3d26a",
@@ -660,12 +666,7 @@
   "cbde3099422e8a06",
   "9454d278e9317a3a",
   "3b4e7d12950f5c61",
-  "42462e8224565c8c",
-  "9e1873d8e4b3d3b6",
-  "9cd24072ddd5ed6d",
-  "d1e603386aebeb02",
-  "2df3f16e9b17c3ed",
-  "ce6f415148365142"
+  "42462e8224565c8c"
  ],
  "https://gamesbeat.com/feed/": [
   "1f2fe87caa102c21",
@@ -847,6 +848,8 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "994e8c297cb2decf",
+  "19465d44f63d8cd0",
   "2c61b22f510c19f9",
   "4abf48379215ab51",
   "8f87325c8bb43d6f",
@@ -1320,6 +1323,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "583b7f4d982b580a",
   "447b41fe2cb2a1ae",
   "f860a0f5c6f4d6f0",
   "448958cd2ed6149e",
@@ -2540,6 +2544,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "3197e478ecd5d9cc",
   "536ff1788abab57b",
   "dba89f43d6b5e224",
   "439f78539f62ec27",
@@ -3038,8 +3043,7 @@
   "c17e4ddf943260ac",
   "cfa15e74ef2fa451",
   "a43c802054a3af4a",
-  "810d8b7d259cefe7",
-  "53644345b133054b"
+  "810d8b7d259cefe7"
  ],
  "https://www.gematsu.com/feed": [
   "d6b5f05feb2e0209",
@@ -3702,6 +3706,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "175838176026ae91",
   "e5e79de48409f560",
   "4c75143d7cb32b42",
   "924dd6ef9ae80a26",
@@ -4156,6 +4161,7 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "411f4f687038fdbb",
   "82fc41a10ddb8c5e",
   "25680441a20747e9",
   "fa892e1f5f44b338",
@@ -4654,8 +4660,7 @@
   "f3ca5bdab60ff6a2",
   "b4c185c26e45910e",
   "e9b0ad55fa7a3c65",
-  "62ed52c7ba8e0041",
-  "b056dbd4472ac406"
+  "62ed52c7ba8e0041"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "0f3a82f812fe8fd2",
