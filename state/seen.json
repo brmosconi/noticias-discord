@@ -167,6 +167,10 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "fb81a23e0eeaf4a8",
+  "0cb0c223a3501cdf",
+  "142de4ac441b9796",
+  "8316e459f8371ad2",
   "fbe7cdbc6caf09ea",
   "5688006687517f9f",
   "943854e9708fc02c",
@@ -662,11 +666,7 @@
   "8cfca6d5ae92d93f",
   "f43053d6dd92cd00",
   "c6c6da3b6d28d33e",
-  "d42ff897191ebc8e",
-  "0ef43bed99d9c2b1",
-  "c27c38bb378aea7f",
-  "3b2b0603c0a75d5b",
-  "c2a6035e6ca87cb0"
+  "d42ff897191ebc8e"
  ],
  "https://gamesbeat.com/feed/": [
   "0ee5d68818b6a6e2",
@@ -850,6 +850,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "c6f65e19353dbcc9",
   "c965d0e4bf075634",
   "9cd19637c538ac7e",
   "459dbb56cbd723c7",
@@ -1180,6 +1181,8 @@
   "1ba7184acff4e038"
  ],
  "https://mynintendonews.com/feed/": [
+  "05dda7a25e8da152",
+  "1ec1a98e173f8e46",
   "523ca20bcda18512",
   "58b447807e6368d2",
   "63ca562a48d82312",
@@ -1761,6 +1764,8 @@
   "e6002a845779fac3"
  ],
  "https://www.eurogamer.net/feed": [
+  "442ebab93ffffce9",
+  "7f38ba1c59da1722",
   "26f53869c84fe1f2",
   "506312c8a5b006f3",
   "bd04a407203c2501",
@@ -2567,6 +2572,11 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "ca8a1b7ad6e779b1",
+  "92dc7919d770eae7",
+  "585b131689438687",
+  "739cac1c162a6aba",
+  "e4837657ce78f9ed",
   "eec4d6598a58c348",
   "b98264eaef05f514",
   "6429dcd0b52673a9",
@@ -3061,12 +3071,7 @@
   "651cc9498dde26c9",
   "325ec399f19ef17c",
   "c71d0b51d1c9c727",
-  "28548d20cb408255",
-  "2c526fb62e0922df",
-  "434cbb0ec492b32e",
-  "dbdfb15bf6764b5c",
-  "75db7f7411448e4b",
-  "aeda8649df2dfdce"
+  "28548d20cb408255"
  ],
  "https://www.gematsu.com/feed": [
   "7a81c993133d2ba0",
@@ -3736,6 +3741,9 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "7cafab12061c88b2",
+  "e6c7b7e1ee48fc1e",
+  "56ee48767a017d6a",
   "e694a919500d1284",
   "43239b156ab8362c",
   "175838176026ae91",
@@ -3775,9 +3783,9 @@
   "36c179f6a9a1d6bf",
   "cb91366bd3c125ef",
   "a0bf2c830b9d3d49",
+  "fde57119ec024a4d",
   "b491cd219b54585c",
   "9e7b4dbbe9b75058",
-  "fde57119ec024a4d",
   "44084a2dc61538c8",
   "b906ff49053de586",
   "e59e83cbbb0ae019",
@@ -4193,6 +4201,9 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "6f99efab0fc05328",
+  "e7062dbaae1f960a",
+  "d3fe6895c70b5b89",
   "c74c0812372c8dfd",
   "03ca1a027636da49",
   "6270d1461ec76e1d",
@@ -4689,12 +4700,10 @@
   "ffb5766876db8fe3",
   "a2599a787a32d061",
   "a62021f8ac88660e",
-  "a123e6ee099a1715",
-  "cc91904f42b52f82",
-  "035d3b53d8f043ee",
-  "13f2dd353f3cbd89"
+  "a123e6ee099a1715"
  ],
  "https://www.purexbox.com/feeds/latest": [
+  "5d14e4f89aa51516",
   "aaa90e234a23f85d",
   "0f3a82f812fe8fd2",
   "19780d2a5c061cad",
@@ -5076,6 +5085,8 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "5af25b965335f203",
+  "b971e1c0b7a7262c",
   "702c9f1d2f9ea724",
   "27bc639b0e75003d",
   "c3f84ccde678cac2",
@@ -5459,6 +5470,8 @@
   "7616a37455cfcc64"
  ],
  "https://www.videogameschronicle.com/feed/": [
+  "9f9a9b31b813c7c1",
+  "a45c7257f4e60357",
   "506e837fd262a004",
   "b6168172645df27b",
   "3c956573bde2d667",
