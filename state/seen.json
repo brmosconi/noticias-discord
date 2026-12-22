@@ -177,6 +177,9 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "66c8f3dcb1d49a1a",
+  "4a5496ff020407d6",
+  "81722f6b2d96522f",
   "0965d080da2b4f8d",
   "919e39f5be2898f1",
   "86357039035b635b",
@@ -673,10 +676,7 @@
   "c8c631cd4d76e9b4",
   "ab42a6173d29ea58",
   "82c7fd8ef4c0290b",
-  "8bcc59c932e176a9",
-  "d877b1769ae0d109",
-  "872e34391a0c6909",
-  "d5a4fb31bb0e0e58"
+  "8bcc59c932e176a9"
  ],
  "https://gamesbeat.com/feed/": [
   "7bf376b47ebca03e",
@@ -870,6 +870,8 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "ca02435c800486bf",
+  "d7f3d709ae5344b9",
   "ee488fcad7b1544d",
   "8f330ec470623af9",
   "d5fbd3b8c5d6ec1d",
@@ -1367,6 +1369,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "f94ece890dd500ba",
   "1584f8c4efa00345",
   "661ce5f07ae8982e",
   "079fa3ade12249da",
@@ -2623,8 +2626,8 @@
  ],
  "https://www.gamesradar.com/feeds.xml": [
   "91fd2d0a8306ca47",
-  "8181edcfac44d3ed",
   "d06fc7664febfcdb",
+  "8181edcfac44d3ed",
   "a7894300d9907950",
   "1911b97cbf93709d",
   "f7bcac5c8d458637",
@@ -3800,6 +3803,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "36dfe9d279683b29",
   "b36ec9a2b2d7637b",
   "75224464a5cdee52",
   "3e0467eade64c216",
@@ -3836,10 +3840,10 @@
   "f4dd5dc881636f42",
   "ff107f0a45a8f75e",
   "a043ceb05760ace6",
-  "8af54e49fbe42802",
   "4970edc94f87dcdb",
-  "6657e4189cbd975a",
+  "8af54e49fbe42802",
   "16456db35b4c7712",
+  "6657e4189cbd975a",
   "4e4e7e34077a6c89",
   "e3ba7d6d16f83f80",
   "3beb0e90333671e8",
@@ -4269,6 +4273,7 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "c218909930cb50ea",
   "f3c92ce951b4b22e",
   "eaae16d899456c47",
   "ca313ab387dee1f0",
@@ -4767,8 +4772,7 @@
   "2c9d928a2a7d9019",
   "c64e0454661d69c2",
   "c7d47cd3a0168d6c",
-  "bba8bde8f53dc513",
-  "76fde05a2b6ca9d4"
+  "bba8bde8f53dc513"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "21bac9a3dbc166e0",
@@ -4921,6 +4925,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "872c7c0f2f2a75a0",
   "4dc1117d20c548d8",
   "0c819252f440879c",
   "7104068d8d4889a5",
