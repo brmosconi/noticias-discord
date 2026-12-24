@@ -182,6 +182,13 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "6a8e5c1a9397c62b",
+  "e640180af4529a7b",
+  "9a6f953b3e02dd90",
+  "e6dff4a4a147c6eb",
+  "26506b8d18bce950",
+  "ecc0fdac5d91452a",
+  "988717e0eba16cda",
   "a205f2d184791a92",
   "cfa8ba2c25e78d45",
   "7540574fc2448310",
@@ -245,7 +252,6 @@
   "5d28e3df5d1ff422",
   "730231b570aa3ae9",
   "eb159c9bc5535e74",
-  "9a6f953b3e02dd90",
   "de816c6867c58421",
   "8a3b29a4eb8dd5e1",
   "7a4aadb9a479c80d",
@@ -675,13 +681,7 @@
   "1e45dde3b92d261f",
   "c0e3a684e63766bb",
   "b75292e8cce295a0",
-  "5e0d426e360dc0ce",
-  "fa6599c496fed418",
-  "bd141c6f841d7f61",
-  "dbc13dc69daf0f1d",
-  "f65304f9065de01f",
-  "ef30d78ab8342557",
-  "1b60f485e3f3615d"
+  "5e0d426e360dc0ce"
  ],
  "https://gamesbeat.com/feed/": [
   "969a595273cffa42",
@@ -1254,6 +1254,7 @@
   "1ba7184acff4e038"
  ],
  "https://mynintendonews.com/feed/": [
+  "36ebd15947303f02",
   "dd215ceaf108d210",
   "f6bf75635574332a",
   "54e7cffd9e2e3e0e",
@@ -2346,11 +2347,12 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "ba029822b361976a",
+  "95eefb1f360597fa",
   "9220424a4e92895b",
   "997f686a34b2ef30",
   "d7577b1ecb011b7e",
   "978c186e8edd1ec8",
-  "ba029822b361976a",
   "8a5101f5b02babfe",
   "e12a1672d29a4f56",
   "5a265c2a4db9be8a",
@@ -2778,8 +2780,8 @@
   "665ee4aa1f6aea06",
   "0eb54e45a3cf6ae4",
   "91fd2d0a8306ca47",
-  "d06fc7664febfcdb",
   "8181edcfac44d3ed",
+  "d06fc7664febfcdb",
   "a7894300d9907950",
   "1911b97cbf93709d",
   "f7bcac5c8d458637",
@@ -3684,6 +3686,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "da053544a6d78a33",
   "5a29cf89b5719595",
   "4ce5dda635dc06e8",
   "1b2944d12bdd957e",
@@ -3950,6 +3953,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "c8f12c1ab8f70001",
   "fd0f3fc66d757eb8",
   "cd1e340524ab839e",
   "86adb09602db0614",
@@ -4440,6 +4444,7 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "2f08973409431bdb",
   "fcd880d6c8acd52f",
   "30a6a74d990ec65d",
   "e17d3bf0a1245936",
@@ -4938,10 +4943,10 @@
   "db4ff942adf58b6d",
   "dca8a3ea7462db94",
   "2ebc16a2e6a991c1",
-  "8662064c7ba2b8a1",
-  "10e25d036a31b8bf"
+  "8662064c7ba2b8a1"
  ],
  "https://www.purexbox.com/feeds/latest": [
+  "75df44cfaac2c94b",
   "bf0d6657b26a8902",
   "21a25059b7ab27a1",
   "a854c65438544ab8",
@@ -5101,6 +5106,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "1f1445b1c888a50e",
   "ff48904d72464485",
   "c05e3bb7f12d8c04",
   "d68374eb66dadd0c",
