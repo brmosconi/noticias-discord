@@ -185,6 +185,8 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "de7b34ed86b18879",
+  "3e0db040c374696e",
   "977b51fb7eb74ff6",
   "00b2ec816d930a1e",
   "c98936530066fd46",
@@ -682,9 +684,7 @@
   "16cd669618e9c374",
   "fad4d1e231606885",
   "9dc748de3664cd71",
-  "325b6cc182630894",
-  "2b015b79a18fbf04",
-  "29cdcece52749a24"
+  "325b6cc182630894"
  ],
  "https://gamesbeat.com/feed/": [
   "9d6fda97dd6ff21c",
@@ -2756,18 +2756,19 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "d4031f9ae221ead7",
   "b311c6d1adbd2316",
   "ae3926e0643112e9",
   "854b8b7745ae641a",
-  "9b5259dabc3ec816",
   "1ec8e457c939839c",
+  "9b5259dabc3ec816",
   "63f11e721da7d579",
   "6d0183e5db656479",
-  "9cd7ccc731adb172",
   "d7f1602ee5766ddd",
+  "9cd7ccc731adb172",
   "a1c4089cf8a36f3c",
-  "85168012887eea51",
   "3a8ad7387d95a619",
+  "85168012887eea51",
   "a6ca6d2a7911d00f",
   "21fcba9a3b09ce65",
   "02de7b1b5b6621fc",
@@ -3254,8 +3255,7 @@
   "7b4f18b221cda653",
   "58a002d80a9e76c1",
   "bb06b7c7fea4e50d",
-  "2f5d41c53032b497",
-  "ac5cb77b8b210c16"
+  "2f5d41c53032b497"
  ],
  "https://www.gematsu.com/feed": [
   "6fad72f8c069f3a0",
@@ -3981,6 +3981,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "1031ad480b8f030e",
   "75d306061c699a0c",
   "45beef07581c559f",
   "cda9810fa5fe23e8",
@@ -4481,6 +4482,7 @@
   "de42d4e7e345e960"
  ],
  "https://www.polygon.com/feed/": [
+  "158d7f8308521ddd",
   "bf6c717f11e5786e",
   "6cc9546165bdea99",
   "4367fc86a7a0ff08",
@@ -4979,8 +4981,7 @@
   "155fe91e48ddbe70",
   "3c5edadf9d4f5fbe",
   "be935c08eda25040",
-  "bf76e102c6659632",
-  "b6448fc4ea92252c"
+  "bf76e102c6659632"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "d136fdf65f8d9a52",
@@ -5146,6 +5147,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "573f4d1358acb6f3",
   "f97196ec664352da",
   "70ed18768b40c330",
   "1f1445b1c888a50e",
@@ -5809,6 +5811,7 @@
   "7616a37455cfcc64"
  ],
  "https://www.videogameschronicle.com/feed/": [
+  "3026e4b388c6be44",
   "8c58c150921dcfb3",
   "bd6e6cbee0ce5b29",
   "d2998cb4cc9e7f2c",
