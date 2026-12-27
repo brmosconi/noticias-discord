@@ -188,6 +188,11 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "e57b02bdd6666a02",
+  "00ceb3d3f8705a40",
+  "6926367f666e2af9",
+  "29d23ff2dd4af571",
+  "39f58895e5b6dbd6",
   "f23a05b8aabe2a9b",
   "a64fcf15a01f2f60",
   "496331b33d44c386",
@@ -275,7 +280,6 @@
   "1b9dbdf713671e57",
   "1ee7f3a3611a95f7",
   "d9c9bc9466827241",
-  "6926367f666e2af9",
   "12dd276fbde13e79",
   "64cd72fd9e85f881",
   "aa3c2e30ff72a8c7",
@@ -683,11 +687,7 @@
   "c7eba36f52d8e61d",
   "6d1aa8dc70512d47",
   "dca83a3823784298",
-  "b2af99beaf38ab97",
-  "7e7d08b1bd36eb66",
-  "dad458b26a7430ed",
-  "3c6bcb8516e25cc9",
-  "43ec043d1813e124"
+  "b2af99beaf38ab97"
  ],
  "https://gamesbeat.com/feed/": [
   "89119fd27c85e20b",
@@ -2813,21 +2813,21 @@
   "4587642759a1efa0",
   "a157f7592bf20952",
   "8f6295f5b31e5798",
-  "6225a769030043e7",
   "dc6c156e8a476816",
+  "6225a769030043e7",
   "28802b452ca1926a",
   "0819d5b048137778",
   "2599cd29bb05a50a",
   "97ee86c10acbaf9d",
-  "e8d69f7d796ef15c",
   "36f24164c4246ae6",
+  "e8d69f7d796ef15c",
   "93f8978f37cb9bc6",
   "d4031f9ae221ead7",
   "b311c6d1adbd2316",
   "ae3926e0643112e9",
   "854b8b7745ae641a",
-  "9b5259dabc3ec816",
   "1ec8e457c939839c",
+  "9b5259dabc3ec816",
   "63f11e721da7d579",
   "6d0183e5db656479",
   "9cd7ccc731adb172",
@@ -3765,6 +3765,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "b8d83cd71ced0564",
   "c34e4b746fafb4fd",
   "0f54c037597a74b2",
   "a10932bc6fa31d09",
@@ -4048,6 +4049,7 @@
   "241f6d61fc8ca7dd"
  ],
  "https://www.pcgamer.com/rss/": [
+  "91f5c294ac59772a",
   "decf300f4f19d4f4",
   "7025e437a8ecb74e",
   "51dc628120c646ae",
@@ -4546,10 +4548,10 @@
   "a5dd04d6b882e878",
   "cce9a364ffa1b280",
   "a1274ecfb93873f7",
-  "0c42689a89204186",
-  "2224aad89b5ec0e6"
+  "0c42689a89204186"
  ],
  "https://www.polygon.com/feed/": [
+  "1f77f765b986e81e",
   "506205c83f9510f5",
   "bc87c9e7fc117be5",
   "6c088da1d1fe5042",
@@ -5048,10 +5050,10 @@
   "cdbbfedbc6514b99",
   "bfcd5087d8ec1870",
   "2acb900689fc0f43",
-  "72c5de9fc3469bf9",
-  "420332eafa38a6b7"
+  "72c5de9fc3469bf9"
  ],
  "https://www.purexbox.com/feeds/latest": [
+  "632691ccc3d59769",
   "b5e1a6ad6c62f30e",
   "7f8d0ddd4dd72baa",
   "cc7e325d09d96841",
