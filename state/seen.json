@@ -29,6 +29,7 @@
   "ec2684f4715d6976"
  ],
  "https://gameinformer.com/rss.xml": [
+  "d387f99b64a2e259",
   "39f592334fb4140e",
   "176c991fb19970c9",
   "cde9274b8350cc87",
@@ -900,6 +901,8 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "7df484d92bfd466f",
+  "4d5d7d682efcc47b",
   "7ad2405f06d6d314",
   "699a47c57c59a9b6",
   "22e16677b457144a",
@@ -2459,6 +2462,7 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "3c32724d7fcbd84d",
   "ba029822b361976a",
   "acc74733e3bd4ec9",
   "55ff989680a60bef",
@@ -4119,11 +4123,11 @@
  "https://www.pcgamer.com/rss/": [
   "a0d7de241ad87dcb",
   "d5b111008d21d810",
-  "ae05749b55d3f674",
   "f1080b67b014e11a",
+  "ae05749b55d3f674",
   "6157983cdda6ed88",
-  "9c2480f1db44e43e",
   "757ece8341a74225",
+  "9c2480f1db44e43e",
   "eb2f0ffe8b546a89",
   "b07dd862f5d344c2",
   "afd8ed9adb7f2450",
@@ -4132,16 +4136,16 @@
   "baa702bb1ac5aa84",
   "a10aea105b09ebd1",
   "a1b30a19c8d534ff",
-  "a0fe8ce61907ddbf",
   "ad2d5070408b5834",
+  "a0fe8ce61907ddbf",
   "91f5c294ac59772a",
   "decf300f4f19d4f4",
   "7025e437a8ecb74e",
-  "ca9f702756bbd495",
   "51dc628120c646ae",
+  "ca9f702756bbd495",
   "2fcb1fe68e7f29bc",
-  "58535ffacfef7fcf",
   "d938ca74d2896c3a",
+  "58535ffacfef7fcf",
   "352da41356fc8b38",
   "5c06bf32c26b5d2c",
   "6340e5277be492fd",
@@ -4151,8 +4155,8 @@
   "7c031ac7239b8f15",
   "dba9e4d275da7cef",
   "8731aa33e59199f9",
-  "748a1dd5060a7972",
   "4b7711f3c7ae6a44",
+  "748a1dd5060a7972",
   "e8a36541c85c74da",
   "1031ad480b8f030e",
   "75d306061c699a0c",
@@ -4619,6 +4623,7 @@
   "84d245c4a68d151c"
  ],
  "https://www.polygon.com/feed/": [
+  "cf078b090e49d7c2",
   "0b76ff44ec744ead",
   "8a8a87b821b5d62f",
   "bd43d5dab514ba4c",
@@ -5117,8 +5122,7 @@
   "dcdef2f6d0ff4d84",
   "c31cb9ae9b50b5d4",
   "2c094d7578b599fa",
-  "e7047a84b4c4c5bc",
-  "2101807c02b81d43"
+  "e7047a84b4c4c5bc"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "5434ea3c47bd1f0f",
@@ -5297,6 +5301,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "3f24b1007f95f3bc",
   "cafdba2652354466",
   "664fd2bdcbe4e23f",
   "bfde85add9c50510",
