@@ -194,6 +194,15 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "99f87bafc66a06ff",
+  "786b397b48055e68",
+  "bfe5c43d949a876a",
+  "3153eaa28fa51064",
+  "7c771cfe880b57ec",
+  "754c80515306a9e0",
+  "50350b0df722e16e",
+  "f1e1f34a140c762e",
+  "63f551336320ac7e",
   "b434e97984ce300a",
   "59e4cddfff846a9b",
   "0dbe06280ee22d2b",
@@ -684,16 +693,7 @@
   "ac631460efa089ac",
   "f16c63c3a72d51bf",
   "e63124f32d727dc8",
-  "0d2f22b615628e0c",
-  "ffdc01a0683ec552",
-  "e100d989a39d11e9",
-  "09cecd6c82d81f75",
-  "e8ed371bfc34a385",
-  "603292094acee001",
-  "b540a4590ebe8f22",
-  "0a70e854b5db7d16",
-  "ca178571aac02f8b",
-  "eb72107133e6e912"
+  "0d2f22b615628e0c"
  ],
  "https://gamesbeat.com/feed/": [
   "886eddb10e1c04a4",
@@ -911,6 +911,9 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "d40b9a3af5802282",
+  "e2ae4dc9afd2f4a2",
+  "a111ff047bceb460",
   "6b193b9bd5b7d909",
   "df1db9df3360793f",
   "40d2a1f958966e37",
@@ -1500,6 +1503,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "c4005ae3db4ef154",
   "8bc0d727a4f8ee05",
   "e57b29445a9bdf0d",
   "3a35f9d88c4d94e0",
@@ -2504,6 +2508,7 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "ce793ca07f04ca74",
   "4e7eee29ff234bd4",
   "ba029822b361976a",
   "7aef6de4413bd254",
@@ -2910,6 +2915,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "f3b722c0772bd404",
   "de8971b81fe19057",
   "67c86a5131279df2",
   "b7baabfc22fb4a33",
@@ -3408,8 +3414,7 @@
   "21e9eebc33d88c59",
   "531776b1fc3daacc",
   "e37ae545ce843bd4",
-  "ce17d624d2a854d5",
-  "e02fbea3e9f000e2"
+  "ce17d624d2a854d5"
  ],
  "https://www.gematsu.com/feed": [
   "74c8cf43b86857d5",
@@ -3879,6 +3884,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "466eaa1f454f593a",
   "4b2e0c33fd1baa9f",
   "e9a1c569505cac87",
   "0e5717491dd5e276",
@@ -4206,8 +4212,8 @@
   "baa702bb1ac5aa84",
   "a10aea105b09ebd1",
   "a1b30a19c8d534ff",
-  "ad2d5070408b5834",
   "a0fe8ce61907ddbf",
+  "ad2d5070408b5834",
   "91f5c294ac59772a",
   "decf300f4f19d4f4",
   "7025e437a8ecb74e",
