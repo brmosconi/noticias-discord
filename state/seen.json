@@ -191,6 +191,8 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "b8a298d65b903ffe",
+  "571250fa0b6653ca",
   "bc3f8e28193a38d5",
   "80febfe3a42ab662",
   "56ed829a6037ea34",
@@ -688,9 +690,7 @@
   "0a5901a748400adc",
   "52924f86c181730b",
   "f28410a8fa80fb78",
-  "177f72d1fc75d13a",
-  "a5bbd2f490d31b70",
-  "7624d36cd286aaed"
+  "177f72d1fc75d13a"
  ],
  "https://gamesbeat.com/feed/": [
   "8f1a57b348147f77",
@@ -2912,8 +2912,8 @@
   "0819d5b048137778",
   "2599cd29bb05a50a",
   "97ee86c10acbaf9d",
-  "e8d69f7d796ef15c",
   "36f24164c4246ae6",
+  "e8d69f7d796ef15c",
   "93f8978f37cb9bc6",
   "d4031f9ae221ead7",
   "b311c6d1adbd2316",
@@ -3834,6 +3834,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "63c91a52ef627290",
   "c200b800594bbbbf",
   "73717216965cba03",
   "db7f99e686831694",
@@ -4130,11 +4131,11 @@
   "4918ff9d81c01ef4",
   "a0d7de241ad87dcb",
   "d5b111008d21d810",
-  "f1080b67b014e11a",
   "ae05749b55d3f674",
+  "f1080b67b014e11a",
   "6157983cdda6ed88",
-  "757ece8341a74225",
   "9c2480f1db44e43e",
+  "757ece8341a74225",
   "eb2f0ffe8b546a89",
   "b07dd862f5d344c2",
   "afd8ed9adb7f2450",
@@ -4143,16 +4144,16 @@
   "baa702bb1ac5aa84",
   "a10aea105b09ebd1",
   "a1b30a19c8d534ff",
-  "ad2d5070408b5834",
   "a0fe8ce61907ddbf",
+  "ad2d5070408b5834",
   "91f5c294ac59772a",
   "decf300f4f19d4f4",
   "7025e437a8ecb74e",
-  "51dc628120c646ae",
   "ca9f702756bbd495",
+  "51dc628120c646ae",
   "2fcb1fe68e7f29bc",
-  "d938ca74d2896c3a",
   "58535ffacfef7fcf",
+  "d938ca74d2896c3a",
   "352da41356fc8b38",
   "5c06bf32c26b5d2c",
   "6340e5277be492fd",
@@ -4162,8 +4163,8 @@
   "7c031ac7239b8f15",
   "dba9e4d275da7cef",
   "8731aa33e59199f9",
-  "4b7711f3c7ae6a44",
   "748a1dd5060a7972",
+  "4b7711f3c7ae6a44",
   "e8a36541c85c74da",
   "1031ad480b8f030e",
   "75d306061c699a0c",
@@ -4629,6 +4630,7 @@
   "25015c8c08cd3c9b"
  ],
  "https://www.polygon.com/feed/": [
+  "e44b22371bc31b6b",
   "73e6756c8c41fbf2",
   "0d4f47c08c633cf6",
   "4276e806bb333806",
@@ -5127,8 +5129,7 @@
   "dbb2ee15926b228e",
   "9a916bbcf54f5717",
   "24bf68d6f30f50b8",
-  "4a8c0ff025f6db1d",
-  "a269038196361e0a"
+  "4a8c0ff025f6db1d"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "5434ea3c47bd1f0f",
