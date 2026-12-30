@@ -195,6 +195,8 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "c11ec616d7354d47",
+  "8dd779177fd1b30e",
   "1c0f9be71e082cb0",
   "e29a162b0e0dfce0",
   "4fcc9e9b3fd7d415",
@@ -692,9 +694,7 @@
   "a8fc1aeaa08905ec",
   "4f5b9e974c4e51d3",
   "2427be655596f162",
-  "1ed20fecdaf74279",
-  "b16256b04a63be2d",
-  "eb81f3d9b797860e"
+  "1ed20fecdaf74279"
  ],
  "https://gamesbeat.com/feed/": [
   "f578d8236e1e7c55",
@@ -2928,6 +2928,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "a8449c3d4a586231",
   "f3b722c0772bd404",
   "de8971b81fe19057",
   "67c86a5131279df2",
@@ -3426,8 +3427,7 @@
   "231d661896ee4b12",
   "21e9eebc33d88c59",
   "531776b1fc3daacc",
-  "e37ae545ce843bd4",
-  "ce17d624d2a854d5"
+  "e37ae545ce843bd4"
  ],
  "https://www.gematsu.com/feed": [
   "d5b66ab9f811ff6e",
@@ -4210,8 +4210,8 @@
   "7891300ccce3a3bc",
   "80d71a9a190b9d07",
   "dfa86a2805beb389",
-  "d52e0ebd6b6d2465",
   "6186136389c138de",
+  "d52e0ebd6b6d2465",
   "9be8d0bd19d92750",
   "1b0fc87af63df14d",
   "4918ff9d81c01ef4",
@@ -4227,8 +4227,8 @@
   "afd8ed9adb7f2450",
   "ba688521df8a1963",
   "9c9c5304eef130a4",
-  "baa702bb1ac5aa84",
   "a10aea105b09ebd1",
+  "baa702bb1ac5aa84",
   "a1b30a19c8d534ff",
   "a0fe8ce61907ddbf",
   "ad2d5070408b5834",
@@ -4241,8 +4241,8 @@
   "d938ca74d2896c3a",
   "58535ffacfef7fcf",
   "352da41356fc8b38",
-  "5c06bf32c26b5d2c",
   "6340e5277be492fd",
+  "5c06bf32c26b5d2c",
   "74df8ea0c5a961a1",
   "374ba099d22f6a3b",
   "a87c9118595cd653",
@@ -4706,6 +4706,7 @@
   "c12258396669acee"
  ],
  "https://www.polygon.com/feed/": [
+  "ba00dd51bbd71dfa",
   "c59dece3baafcc3b",
   "87084163fac495e2",
   "715cab93cd1913fa",
@@ -5204,8 +5205,7 @@
   "cd19f2a0e61b496e",
   "c7ce618b2cef5900",
   "bd72384f41d216c1",
-  "9781d44c3ca05c3a",
-  "978013e86cbc2cdf"
+  "9781d44c3ca05c3a"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "e0c1f4bb59799704",
@@ -5389,6 +5389,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "5ec4c19f684d9357",
   "d1d825c3322fcf7f",
   "e8f699e071f18626",
   "aa1bb605db191f86",
