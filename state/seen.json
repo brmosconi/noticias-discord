@@ -200,6 +200,14 @@
   "41f65c26db14da66"
  ],
  "https://gamerant.com/feed/": [
+  "28381bbb12050fd4",
+  "ec331125b6c16d26",
+  "ad6d76659325eca7",
+  "5f6cc40d5f1b2a52",
+  "99341acfceea42fa",
+  "83993279a8d4b83c",
+  "9a6f953b3e02dd90",
+  "31a2b4cbbad7b408",
   "6a25838944f3a9ab",
   "3f550757a4aca4e0",
   "9f49a964bf750770",
@@ -261,7 +269,6 @@
   "3f18ef780948e4a0",
   "79587d3b8ec7a3b8",
   "5707223711c5b5be",
-  "9a6f953b3e02dd90",
   "c0f937a55fb06c58",
   "0c2a22d951bbaed4",
   "8dd24c27fa5e2fb3",
@@ -692,14 +699,7 @@
   "6bea3add97d0448d",
   "4200e1d7149f700a",
   "00a73c7fef4a94b5",
-  "3f75c2a7b7003158",
-  "b9e2d18bc2761082",
-  "8e6163b48c2f1501",
-  "a0cb06c02dd748c6",
-  "31156b45c7f962a3",
-  "6a2822b5e039e470",
-  "6aba5f875fedfaba",
-  "0f1dbfc8b5a342ad"
+  "3f75c2a7b7003158"
  ],
  "https://gamesbeat.com/feed/": [
   "2fea79d98d831f4c",
@@ -928,6 +928,7 @@
   "97484cd9aee8e7a4"
  ],
  "https://kotaku.com/feed": [
+  "622b6ea459ce3cab",
   "28f763ccbffc16dc",
   "9c88191458b9fd0f",
   "ba3a01938b572877",
@@ -1545,6 +1546,7 @@
   "d93e42af5c9f4e97"
  ],
  "https://www.destructoid.com/feed/": [
+  "a4c54b79c7f12d15",
   "72f3b5f145b8888d",
   "dcaf5bcafc938811",
   "4877f3f3301eece7",
@@ -1675,7 +1677,6 @@
   "448958cd2ed6149e",
   "d113cdc0b567f5f5",
   "a28befab67f0071e",
-  "a4c54b79c7f12d15",
   "1b34b043da086959",
   "96fb7fde3e9bae42",
   "b428c1615da010b8",
@@ -2570,6 +2571,8 @@
   "7b2da8321dd4b388"
  ],
  "https://www.gamespot.com/feeds/mashup/": [
+  "ba029822b361976a",
+  "175a56abdf6d2ece",
   "eca44bf1c31a1bd2",
   "1ab2648c6f93adb9",
   "ad6ac27ccff57f4e",
@@ -2580,7 +2583,6 @@
   "9dd3651e843d58b4",
   "ce793ca07f04ca74",
   "4e7eee29ff234bd4",
-  "ba029822b361976a",
   "7aef6de4413bd254",
   "b53a80e5be6db1a9",
   "0b39f33d78f5f155",
@@ -2984,6 +2986,7 @@
   "e7871a311e859dff"
  ],
  "https://www.gamesradar.com/feeds.xml": [
+  "19f5501fecaf8e66",
   "8ad8230d2207bf61",
   "796fa1e393e23398",
   "3a85c02be6e35acf",
@@ -3482,8 +3485,7 @@
   "bfcf838cb22c6e9a",
   "c2f6fd715a319074",
   "9523cf7f1eb73ba5",
-  "0059c0f22f0d45d4",
-  "19b6c7316621fab4"
+  "0059c0f22f0d45d4"
  ],
  "https://www.gematsu.com/feed": [
   "206e4459472a1c2b",
@@ -3960,6 +3962,7 @@
   "5325244dc1ca37a0"
  ],
  "https://www.nintendolife.com/feeds/latest": [
+  "c3303e21cec549c0",
   "d8662116798f2e8d",
   "f3dfbfa6bba11b95",
   "04d72f0f7ea5eeb9",
@@ -4295,8 +4298,8 @@
   "7891300ccce3a3bc",
   "80d71a9a190b9d07",
   "dfa86a2805beb389",
-  "d52e0ebd6b6d2465",
   "6186136389c138de",
+  "d52e0ebd6b6d2465",
   "9be8d0bd19d92750",
   "1b0fc87af63df14d",
   "4918ff9d81c01ef4",
@@ -4312,8 +4315,8 @@
   "afd8ed9adb7f2450",
   "ba688521df8a1963",
   "9c9c5304eef130a4",
-  "baa702bb1ac5aa84",
   "a10aea105b09ebd1",
+  "baa702bb1ac5aa84",
   "a1b30a19c8d534ff",
   "ad2d5070408b5834",
   "a0fe8ce61907ddbf",
@@ -4326,8 +4329,8 @@
   "d938ca74d2896c3a",
   "58535ffacfef7fcf",
   "352da41356fc8b38",
-  "5c06bf32c26b5d2c",
   "6340e5277be492fd",
+  "5c06bf32c26b5d2c",
   "74df8ea0c5a961a1",
   "374ba099d22f6a3b",
   "a87c9118595cd653",
@@ -4780,6 +4783,9 @@
   "698baaf450c5a4f0"
  ],
  "https://www.polygon.com/feed/": [
+  "fc1b709d9ad85566",
+  "983a4b3acf4eff46",
+  "915bf4faf4faae89",
   "0b625d53bc27ed7f",
   "4bc9ab8e2a39fc6e",
   "4130ac2dcbddeaa9",
@@ -5276,10 +5282,7 @@
   "af9faff33c1804df",
   "68edba25c630dc6b",
   "86a79066d549fe77",
-  "94dafea302f3c602",
-  "c6509ad8b75a4b73",
-  "e5ef46a8a6985bca",
-  "1bfc14eab8065a9e"
+  "94dafea302f3c602"
  ],
  "https://www.purexbox.com/feeds/latest": [
   "eafc0fff7e3ca364",
@@ -5470,6 +5473,7 @@
   "c81a234faa618fb2"
  ],
  "https://www.pushsquare.com/feeds/latest": [
+  "cd26bea1fec8ab6d",
   "327690d44497af51",
   "9eb8a80cf83a58bc",
   "df4b22e106fab01e",
@@ -5767,6 +5771,7 @@
   "73c5bf3f67d34bde"
  ],
  "https://www.rockpapershotgun.com/feed": [
+  "537eb6aed1de1c5f",
   "d603c2b30465d69e",
   "31f1e43c1b35f1cc",
   "8116f9ca245000da",
@@ -6181,6 +6186,7 @@
   "7616a37455cfcc64"
  ],
  "https://www.videogameschronicle.com/feed/": [
+  "23c35274aa8684eb",
   "c9570f0dd5e739ea",
   "459d11b9e30f73cb",
   "7f0e2da265d1d2a3",
